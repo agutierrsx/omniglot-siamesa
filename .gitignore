@@ -1,0 +1,24 @@
+# Entorno de desarrollo
+.venv/
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+*.py[cod]
+.vscode/
+.idea/
+.env
+.DS_Store
+Thumbs.db
+
+# Archivos que generan los scripts
+/datos/
+/modelos/
+/resultados/
+*.pt
+*.pth
+*.npz
+
+# Documentos y archivos comprimidos
+*.pdf
+*.zip
+*.pptx
